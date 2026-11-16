@@ -142,6 +142,30 @@ Description: Native live Markdown editor
  Ships its own GTK 4 / libadwaita under /opt/mori, so it behaves the same on
  every distribution (Ubuntu 22.04+, Debian 12+).
 
+Package: mori
+Architecture: amd64
+Version: 1.1.0
+Priority: optional
+Section: editors
+Maintainer: mori <support@motemd.com>
+Installed-Size: 123164
+Depends: libc6 (>= 2.35), fontconfig-config, libegl1, libexpat1, libfreetype6, libgcc-s1, libgl1, libstdc++6, libx11-6, libxau6, libxcb-render0, libxcb-shm0, libxcb1, libxcursor1, libxdamage1, libxdmcp6, libxext6, libxfixes3, libxi6, libxinerama1, libxrandr2, libxrender1, zlib1g
+Recommends: fonts-noto-cjk, ibus-hangul, shared-mime-info, xdg-utils
+Breaks: mote (<< 1.1.0-2)
+Replaces: mote (<< 1.1.0-2)
+Filename: pool/stable/m/mori/mori_1.1.0_amd64.deb
+Size: 35356956
+MD5sum: 2dc67f307d070df20f49d38fab77d9ab
+SHA1: b2e4e89af4678142893b6c9f42e8e15ac2828e23
+SHA256: 9a2d7de7b965b422a49d2303666bd5afc758931be6a3cc8576d99a08bc6b11f2
+SHA512: a1e9daf6457b22ec75174e6c4fe700e5951b6ec4c43818f9fd85c530d31f406a14d25df3c471843f3acd8c53a0277b8dcaeca94a08f0989660d258bb5c510097
+Homepage: https://motemd.com
+Description: Native live Markdown editor
+ Typora-class inline editing without a web engine. Nothing runs while idle,
+ typing uses a fraction of one core, and the file is saved exactly as typed.
+ Ships its own GTK 4 / libadwaita under /opt/mori, so it behaves the same on
+ every distribution (Ubuntu 22.04+, Debian 12+).
+
 Package: mote
 Architecture: all
 Version: 1.0.2-2
@@ -251,6 +275,25 @@ MD5sum: fbcb0fae967971cb80f4b67065de3fcb
 SHA1: ff2b9885bbd780ca8682c2a464402d03d22eba16
 SHA256: 56ad20835145144f6aa7c220e987f28f6ebfea30ba9e175d0924185e7ffec033
 SHA512: fe486dd62a4085bb570fe2c72f1a30dc8ac2adca69dbd24d8e8d3dcd74a37bcc8df2fd14a0fb2dc226224482814f55ca53339a204ae4fd8da53f21fd38aed707
+Homepage: https://motemd.com
+Description: transitional package — mote is now mori
+ mote was renamed mori. This empty package pulls in  and can be removed
+ once it is installed.
+
+Package: mote
+Architecture: all
+Version: 1.1.0-2
+Priority: optional
+Section: oldlibs
+Maintainer: mori <support@motemd.com>
+Installed-Size: 0
+Depends: mori (>= 1.1.0)
+Filename: pool/stable/m/mori/mote_1.1.0-2_all.deb
+Size: 804
+MD5sum: e44510fdeff427e72a2af80e067dffec
+SHA1: 2229b1653d009bf0f0d8baa9045c047033f69d7f
+SHA256: 4b3210bb81287938a04d4ed9f235dca0334deedf2d78eec2373d724848a5270e
+SHA512: d62f0f04980a86f12ea6a9c9024b62bb3e3c0cf7bb715276f365e72c3f9f7995e2ab47215bb962f73497b52de116ff7451c6b68a7416586bf28030b29162b194
 Homepage: https://motemd.com
 Description: transitional package — mote is now mori
  mote was renamed mori. This empty package pulls in  and can be removed
