@@ -4,30 +4,30 @@ Hash: SHA512
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Mon, 16 Nov 2026 07:43:03 +0000
+Date: Tue, 15 Dec 2026 14:46:00 +0000
 Label: mori
 Origin: mori
 Suite: stable
 MD5Sum:
- 736fc775fb3ee4e8780729b79045edf3              132 Release
- 56733b2d6804a66b85a0be30f9c8a8f4            17386 main/binary-amd64/Packages
- 545a228443952e69042babf878ae82da             4089 main/binary-amd64/Packages.gz
+ 21a916f41b8ecd0a132df06e75fcd40c              132 Release
+ 23e164b7d7fe2e8da8aa3e1e36ac9cbb            19352 main/binary-amd64/Packages
+ 29673338579344caca74947853fc7068             4493 main/binary-amd64/Packages.gz
 SHA1:
- a028777c580d6f52b3a24b1b0cbf35919381cd20              132 Release
- aa9e01b0e8446552b8d3c46fd6239bac9325d42b            17386 main/binary-amd64/Packages
- df03e09558e87a874f45c4aada8ea764ae010907             4089 main/binary-amd64/Packages.gz
+ adfa87dbe0b36690626da2439c35053dd66c5781              132 Release
+ 81edc28e076dba8439bf6b887035bba1efc6c8c8            19352 main/binary-amd64/Packages
+ 6964ae4bd18cb2b98ca8f00f3ed88a6222cfc996             4493 main/binary-amd64/Packages.gz
 SHA256:
- c6d9dab3ad7a8c49c25dda8beae5d39c4f59f325529dc9c8d48ff68fad701076              132 Release
- be35f6236d6197f4e3f9681647b17405d00384898b0cfca4030188db68629800            17386 main/binary-amd64/Packages
- 8a531bb0cb8cdd6f9598d86512436677601855addff23448dc47ce75bdc6965f             4089 main/binary-amd64/Packages.gz
+ b12e30f4e786c30eb3e12ed589a7bae282cd8e96cb7e1dd5df6417b24550c696              132 Release
+ 8a68f641a66144b9547bdb0c7a915a6c135dda03f55f0fa7c1f8239cfe3ab4bc            19352 main/binary-amd64/Packages
+ b5e0a7cfd82700f5864e431292f264a954a44175fe6cdc3fcad90ac69cb17ac2             4493 main/binary-amd64/Packages.gz
 SHA512:
- 477f706b2275d80c88d617d36c45bb45230f138be96e5148622e7a88e28300912b22024176b715c023fa317a60e28d66c108a0a276e8ec118d4f5ba30f868713              132 Release
- ad37981b9f5332bbf3d41704b0c44cfd5670c7b61a0b614a3fc1695483dbb639bd75589e5843a7682228642d16e6886cb61612994b32eb33640da7ab46c698c5            17386 main/binary-amd64/Packages
- 508e2138487bd27a05ba9018c8b511cca12349ae5bcf90e76b26adf179ebe0bf62264098e1aabeeeb87a3c5b6c5591b0b1f567e81e6ce07edf5e8bf9abeaf6a5             4089 main/binary-amd64/Packages.gz
+ 3a50ccb11344bc553cee10e9ce7aefd2b8c4593b289ab2781c82fb287a247c982fe10a50ce1e7518cc2cc5f6d5bfe637de54d04a1e5d7b2b19f2011f40762777              132 Release
+ 68308c278962dcf9f52a4a68681eacbdd524789e03b23307dacd78d6916c6a68413014c3759711001cb574d968b5c8e7021be6f9c057775e251be1f4409388a7            19352 main/binary-amd64/Packages
+ b08d532c5878db90b9460d9e3536f492af717e3cae8d7eade2286395ef32d1e2a181529769863ddeee6520ee6a1931ae16356b09fdf9d5c67a552ce7bea3f523             4493 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQuJZ7ys2kOzgs/VtlmWJMSy4RHXwUCavq0BwAKCRBmWJMSy4RH
-X/YvAQCs0rKN8CR3ka+cRA01Z/FKE+XWwuOY2KJYt6jX32dUjgEAyGZhQPT0hebe
-oDbnacwsEpzkfwN4QArIPyM0TtuXiQ4=
-=vbrU
+iHUEARYKAB0WIQQuJZ7ys2kOzgs/VtlmWJMSy4RHXwUCayFSqAAKCRBmWJMSy4RH
+Xw0bAQCj3w9k5tWcR5SlyaH2zAxLysSW7SxKinfSFMdYvlNnvwEAlo9l4Iv2AEh4
+LuybXh45MMvk9DwX+vy7ZRB/E3VH9gU=
+=pj4/
 -----END PGP SIGNATURE-----
